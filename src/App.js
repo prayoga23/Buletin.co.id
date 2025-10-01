@@ -205,32 +205,33 @@ const Header = ({ activePage, onNavigate }) => {
     </div>
           {/* Centered Navigation */}
           <div className="flex items-center justify-center">
-            <div className="flex items-center bg-white/10 backdrop-blur-md p-1.5 rounded-2xl border border-white/20 shadow-lg shadow-black/5">
+            <div className="flex items-center bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
               <button 
                 onClick={() => onNavigate('reading')} 
-                className={`glass-button flex items-center px-6 py-3 rounded-full font-semibold text-sm gap-2 transition-all duration-300 ${
+                className={`flex items-center px-6 py-3 font-semibold text-sm gap-2 transition-all duration-300 relative ${
                   activePage === 'reading' 
-                    ? 'bg-white/20 text-blue-600 shadow-lg shadow-blue-500/20 border border-white/30' 
-                    : 'text-slate-600 hover:text-slate-800 hover:bg-white/10'
+                    ? 'bg-white text-blue-600 border-2 border-blue-500 shadow-lg shadow-blue-500/20 rounded-l-xl' 
+                    : 'text-gray-600 hover:text-gray-800 rounded-l-xl'
                 }`}
               >
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/>
                 </svg>
                 Reading
               </button>
+              <div className="w-px h-6 bg-gray-200"></div>
               <button 
                 onClick={() => onNavigate('writing')} 
-                className={`glass-button flex items-center px-6 py-3 rounded-full font-semibold text-sm gap-2 transition-all duration-300 ${
+                className={`flex items-center px-6 py-3 font-semibold text-sm gap-2 transition-all duration-300 ${
                   activePage === 'writing' 
-                    ? 'bg-white/20 text-blue-600 shadow-lg shadow-blue-500/20 border border-white/30' 
-                    : 'text-slate-600 hover:text-slate-800 hover:bg-white/10'
+                    ? 'bg-white text-blue-600 border-2 border-blue-500 shadow-lg shadow-blue-500/20 rounded-r-xl' 
+                    : 'text-gray-600 hover:text-gray-800 rounded-r-xl'
                 }`}
               >
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
                 </svg>
-                Writing
+                Start Writing
               </button>
             </div>
           </div>
